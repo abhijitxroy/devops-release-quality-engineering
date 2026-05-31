@@ -234,6 +234,7 @@ This repository discusses those topics from deployment reliability and operation
 
 ## Repository Structure
 
+```text
 devops-release-quality-engineering/
 ├── ci-cd/
 ├── diagrams/
@@ -246,6 +247,8 @@ devops-release-quality-engineering/
 ├── release-engineering/
 ├── rollback-recovery/
 └── scripts/
+```
+
 ---
 
 ## Engineering Focus Areas
